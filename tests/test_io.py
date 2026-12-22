@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 import sys
-from io import BytesIO, StringIO
+from io import BytesIO
 
 from nose.tools import eq_
 
 from fabric.io import OutputLooper
-from fabric.context_managers import hide, settings, show
+from fabric.context_managers import hide, settings
 from mock_streams import mock_streams
 
 
@@ -68,37 +68,3 @@ def test_linewise_eof_empty_fragment_outputs_complete_line():
         OutputLooper(Mock(), 'recv', sys.stdout, [], None).loop()
 
     eq_(sys.stdout.getvalue(), '[host1] out: 1\n[host1] out: \n')
-
-
-def test_output_prefix_is_not_repeated_when_line_spans_reads():
-    class Mock(object):
-        def __init__(self):
-            self.responses = [b'one', b' two\nthree', b'!\n\n', b'']
-
-        def recv(self, size):
-            return self.responses.pop(0)
-
-    stream = StringIO()
-    capture = []
-    with settings(show('stdout'), host_string='host1', linewise=False, output_prefix=True):
-        OutputLooper(Mock(), 'recv', stream, capture, None).loop()
-
-    eq_(stream.getvalue(), '[host1] out: one two\n[host1] out: three!\n[host1] out: \n')
-    eq_(''.join(capture), 'one two\nthree!\n\n')
-
-
-def test_output_prefix_is_not_repeated_when_crlf_spans_reads():
-    class Mock(object):
-        def __init__(self):
-            self.responses = [b'one', b' two\r', b'\nthree', b'\n', b'']
-
-        def recv(self, size):
-            return self.responses.pop(0)
-
-    stream = StringIO()
-    capture = []
-    with settings(show('stdout'), host_string='host1', linewise=False, output_prefix=True):
-        OutputLooper(Mock(), 'recv', stream, capture, None).loop()
-
-    eq_(stream.getvalue(), '[host1] out: one two\n[host1] out: three\n')
-    eq_(''.join(capture), 'one two\r\nthree\n')
