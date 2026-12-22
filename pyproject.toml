@@ -1,6 +1,6 @@
 [project]
 name = "fab-classic"
-version = "1.20.10"
+version = "1.20.11"
 description = "fab-classic is a simple, Pythonic tool for remote execution and deployment."
 readme = "README.rst"
 requires-python = ">=3.12"
@@ -55,14 +55,4 @@ dev = [
     "fudge",
     "jinja2<4.0",
     "nose-py3>=1.9.0",
-]
-doc = [
-    "alabaster==0.7.12",
-    "docutils==0.16",
-    "markupsafe==1.1.1",
-    "pygments==2.7.4",
-    "releases==1.6.3",
-    "semantic-version==2.6.0",
-    "setuptools<81",
-    "sphinx==1.8.5",
 ]
