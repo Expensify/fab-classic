@@ -1,5 +1,4 @@
 #!/usr/bin/env python
-import os
 from setuptools import setup
 
 from fabric.version import get_version
@@ -7,11 +6,7 @@ from fabric.version import get_version
 
 long_description = open("README.rst").read()
 
-# set PARAMIKO_REPLACE=1 to require "paramiko" instead of "paramiko-ng"
-# FORKED FROM MAIN: we are hard coding this to paramiko because paramiko-ng
-# is broken -- see https://github.com/ploxiln/paramiko-ng/issues/130 and 
-# https://github.com/ploxiln/paramiko-ng/pull/149
-paramiko = 'paramiko' # if os.environ.get('PARAMIKO_REPLACE') else 'paramiko-ng'
+paramiko = 'paramiko'
 
 setup(
     name='fab-classic',
