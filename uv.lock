@@ -320,7 +320,7 @@ doc = [
 [package.metadata]
 requires-dist = [
     { name = "cryptography", specifier = ">=50.0.2" },
-    { name = "paramiko", specifier = ">=3.3.2" },
+    { name = "paramiko", specifier = ">=2.0" },
 ]
 
 [package.metadata.requires-dev]

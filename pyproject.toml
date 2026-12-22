@@ -9,7 +9,7 @@ maintainers = [{ name = "Pierce Lopez", email = "pierce.lopez@gmail.com" }]
 urls = { Homepage = "https://github.com/ploxiln/fab-classic" }
 dependencies = [
     "cryptography>=50.0.2",
-    "paramiko>=3.3.2",
+    "paramiko>=2.0",
 ]
 license = "BSD-3-Clause"
 license-file = ["LICENSE"]
