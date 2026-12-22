@@ -313,6 +313,7 @@ doc = [
     { name = "pygments" },
     { name = "releases" },
     { name = "semantic-version" },
+    { name = "setuptools" },
     { name = "sphinx" },
 ]
 
@@ -336,6 +337,7 @@ doc = [
     { name = "pygments", specifier = "==2.7.4" },
     { name = "releases", specifier = "==1.6.3" },
     { name = "semantic-version", specifier = "==2.6.0" },
+    { name = "setuptools", specifier = "<81" },
     { name = "sphinx", specifier = "==1.8.5" },
 ]
 

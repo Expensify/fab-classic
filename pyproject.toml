@@ -63,5 +63,6 @@ doc = [
     "pygments==2.7.4",
     "releases==1.6.3",
     "semantic-version==2.6.0",
+    "setuptools<81",
     "sphinx==1.8.5",
 ]

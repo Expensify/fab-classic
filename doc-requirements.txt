@@ -4,4 +4,5 @@ MarkupSafe==1.1.1
 Pygments==2.7.4
 releases==1.6.3
 semantic_version==2.6.0
+setuptools<81
 Sphinx==1.8.5
