@@ -160,8 +160,7 @@ class OutputLooper(object):
                             self._flush_line(self.prefix + "".join(line) + end_of_line + "\n")
                             line = []
                         else:
-                            prefix = "" if initial_prefix_printed else self.prefix
-                            self._flush(prefix + end_of_line + "\n")
+                            self._flush(self.prefix + end_of_line + "\n")
                         initial_prefix_printed = False
 
                     if self.linewise:
