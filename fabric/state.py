@@ -8,9 +8,9 @@ from optparse import make_option
 
 import paramiko as ssh
 
-from fabric.network import HostConnectionCache, _ThreadLocalHostConnectionCache
+from fabric.network import HostConnectionCache, _ThreadLocalHostConnectionCache  # noqa: F401
 from fabric.version import get_version
-from fabric.utils import _AliasDict, _AttributeDict, _ThreadLocalAttributeDict
+from fabric.utils import _AliasDict, _AttributeDict, _ThreadLocalAttributeDict  # noqa: F401
 
 
 #
