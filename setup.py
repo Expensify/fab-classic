@@ -20,7 +20,7 @@ setup(
     url='https://github.com/ploxiln/fab-classic',
     packages=['fabric', 'fabric.contrib'],
     python_requires=">=3.12",
-    install_requires=['cryptography>=50.0.2', paramiko + '>=2.0'],
+    install_requires=['cryptography>=50.0.2', paramiko + '>=4.0.0'],
     entry_points={
         'console_scripts': [
             'fab = fabric.main:main',
