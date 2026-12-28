@@ -1,6 +1,6 @@
 [project]
 name = "fab-classic"
-version = "1.20.11"
+version = "1.20.12"
 description = "fab-classic is a simple, Pythonic tool for remote execution and deployment."
 readme = "README.rst"
 requires-python = ">=3.12"
