@@ -3,12 +3,13 @@ name = "fab-classic"
 version = "1.20.11"
 description = "fab-classic is a simple, Pythonic tool for remote execution and deployment."
 readme = "README.rst"
-requires-python = ">=3.5"
+requires-python = ">=3.12"
 authors =[{ name = "Jeff Forcier", email = "jeff@bitprophet.org" }]
 maintainers = [{ name = "Pierce Lopez", email = "pierce.lopez@gmail.com" }]
 urls = { Homepage = "https://github.com/ploxiln/fab-classic" }
 dependencies = [
-    "paramiko>=2.0"
+    "cryptography>=50.0.2",
+    "paramiko>=2.0",
 ]
 license = "BSD-3-Clause"
 license-file = ["LICENSE"]
