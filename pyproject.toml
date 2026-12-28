@@ -1,14 +1,15 @@
 [project]
 name = "fab-classic"
-version = "1.20.11"
+version = "1.20.13"
 description = "fab-classic is a simple, Pythonic tool for remote execution and deployment."
 readme = "README.rst"
-requires-python = ">=3.5"
+requires-python = ">=3.12"
 authors =[{ name = "Jeff Forcier", email = "jeff@bitprophet.org" }]
 maintainers = [{ name = "Pierce Lopez", email = "pierce.lopez@gmail.com" }]
 urls = { Homepage = "https://github.com/ploxiln/fab-classic" }
 dependencies = [
-    "paramiko>=2.0"
+    "cryptography>=50.0.2",
+    "paramiko>=4.0.0",
 ]
 license = "BSD-3-Clause"
 license-file = ["LICENSE"]
@@ -33,7 +34,7 @@ fab = "fabric.main:main"
 # any breaking changes automatically but we will get bug fixes and improvements.
 # If the bundled version is outside of these constraints, uv will auto download
 # a compatible version.
-requires = ["uv_build>=0.9.17,<0.13.0"]
+requires = ["uv_build>=0.14.0,<0.15.0"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
