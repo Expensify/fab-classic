@@ -23,7 +23,7 @@ Be sure to ``pip uninstall fabric`` first if you happen to have it installed,
 because *fab-classic* uses the same import name "fabric" and entrypoint (tool)
 name "fab".
 
-*fab-classic* depends on `paramiko <https://github.com/paramiko/paramiko/>`_.
+*fab-classic* depends on `paramiko <https://github.com/paramiko/paramiko/>`_ 4.0.0 or newer.
 Uninstall *paramiko-ng* first if it is installed, since both packages use the
 same import name.
 
